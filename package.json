@@ -1,0 +1,17 @@
+{
+  "name": "highgoal",
+  "version": "1.0.0",
+  "description": "Kick.com goal tracker with real-time updates for OBS overlay",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.76.1",
+    "bcryptjs": "^3.0.2",
+    "crypto-js": "^4.2.0",
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}

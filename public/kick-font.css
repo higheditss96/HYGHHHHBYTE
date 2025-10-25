@@ -1,0 +1,29 @@
+@font-face {
+  font-family: 'Kick';
+  src: url('https://fonts.cdnfonts.com/s/93480/Montserrat-Black.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kick';
+  src: url('https://fonts.cdnfonts.com/s/93480/Montserrat-ExtraBold.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kick';
+  src: url('https://fonts.cdnfonts.com/s/93480/Montserrat-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.kick-font {
+  font-family: 'Kick', 'Montserrat', sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
